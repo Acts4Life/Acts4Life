@@ -6,6 +6,8 @@ Reusable examples for small businesses and IT teams. Each includes a demo, tests
 | --- | --- |
 | `ai-it-department` | In review |
 | `cleaning-business-scheduler` | In review |
+| `cleaning-operations-hub` | In review |
+| `personal-routine-planner` | In review |
 | `status-first-dashboard` | In review |
 
 ## Build for your company
