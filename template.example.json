@@ -1,0 +1,14 @@
+{
+  "company_name": "Example Systems",
+  "brand": {
+    "name": "Example",
+    "color": "#225588"
+  },
+  "services": [
+    "Automation"
+  ],
+  "schedules": {
+    "time_zone": "America/Chicago"
+  },
+  "ai_provider": "choose-your-provider"
+}
